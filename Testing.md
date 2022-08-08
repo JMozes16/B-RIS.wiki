@@ -4,7 +4,7 @@ This page is intended to introduce users to the format bris developers used to w
 
 # Writing Test
 
-Test files can be identified by .test.js (Example: inverse.test.js). There are test suites for each rule in use, 13 in total. Examples of the format used to write test can be found under verifiers then under the specific rule. Example, verifiers -> Association -> Association.test.js
+Test files can be identified by .test.js (Example: inverse.test.js). There are test suites for each rule in use, 13 in total. Test cases uses toBeTruthy and toBeFalsy to assert the equivalence of statement1 and statement2 under the chosen rule. Examples of the format used to write test can be found under verifiers then under the specific rule. Example, verifiers -> Association -> Association.test.js
 
 # Running Test
 
