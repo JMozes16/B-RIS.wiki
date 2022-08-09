@@ -8,4 +8,4 @@ Test files can be identified by .test.js (Example: inverse.test.js). There are t
 
 # Running Test
 
-To run tests first clone the repository and ensure that you have installed the most current versions of npm and node.js. Steps to install npm and node.js  can be found [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm#less-common-operating-systems). Open your terminal and switch to the appropriate directory and run npm run test.
+To run tests first clone the repository and ensure that you have installed the most current versions of npm and node.js. Steps to install npm and node.js  can be found [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm#less-common-operating-systems). Open terminal and switch to the appropriate directory and run npm run test.
