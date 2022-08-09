@@ -1,0 +1,74 @@
+## Welcome!
+To all the new B-RIS members, welcome! Here is a simple guide on how to get on the path to making your first contribution.
+
+## Clone the Repository
+There are two different ways to clone the repository, via terminal or Github Desktop
+
+### Terminal
+To run in a terminal:
+```
+git clone https://github.com/JMozes16/bris 
+cd bris
+```
+
+***
+
+### Github Desktop
+For cloning the repository with GitHub desktop, feel free to follow along with the pictures that follow the written instructions.
+
+Either download or open GitHub desktop. Once downloaded and logged into your GitHub account, head to the top bar, click file, and then click "Clone Repository"
+
+<img width="737" alt="first" src="https://user-images.githubusercontent.com/95391501/180616019-29ed6485-f644-4648-995f-f35c354c894c.PNG">
+
+\
+When in the clone repository setting, there are three options, Github.com, GitHub Enterprise, and URL. Click on URL, enter: [https://github.com/JMozes16/bris](https://github.com/JMozes16/bris) for the Repository URL / GitHub username and repository, and choose a local path best suited for you. (I recommend putting it in your GitHub folder in your Documents)
+\
+\
+\
+<img width="742" alt="second" src="https://user-images.githubusercontent.com/95391501/180616345-8a796dc3-9623-45a7-a408-7a887cbe82f7.PNG">
+
+
+## Start Development
+Now that we have the repository cloned, it is time to start developing! Since we don't have the issues created yet, it is up to you as the developer what you plan on contributing towards. When you want to start contributing, it is best to create a branch so that all of the changes are not happening on the master branch. 
+\
+**It is important to name the branches around what you are working on! For instance: Identity_Test_Suite or Adding_Buttons** 
+\
+Below are two ways to create a branch: Terminal and GitHub Desktop
+
+### Terminal
+To create a new branch in a terminal:
+```
+git checkout -b ＜new-branch-name＞
+```
+Using checkout will also allow you to automatically switch to the new branch that was created, so you don't have to switch to the branch yourself.
+
+Lastly, you need to publish the branch, and you can do so by entering this into your terminal:
+```
+git push -u origin <new-branch-name>
+```
+
+### GitHub Desktop
+For creating a new branch with GitHub desktop, feel free to follow along with the pictures that follow the written instructions.
+
+Now that GitHub Desktop is downloaded and the repository is cloned, the current branch that your desktop should be set on is master. Click on current branch and a dropdown menu with other branches, recent branches that you were working on, and the current branch.
+\
+\
+\
+<img width="955" alt="third" src="https://user-images.githubusercontent.com/95391501/183727928-9e38b81b-706d-4b4c-bc9f-28cfdaba239f.PNG">
+
+Click on the white button that says new branch. Enter the name of the branch. 
+\
+\
+\
+<img width="960" alt="fourth" src="https://user-images.githubusercontent.com/95391501/183728229-599b7f37-6b9f-48ef-b0a4-29f6256feca5.PNG">
+\
+\
+\
+Once that is finished, the last step is to publish the branch. A blue box will pop up once the branch is committed, from there all that is needed is to hit the darker blue button that "Publish Branch". Once that is published, you can begin coding!
+
+
+## Committing to your Branch
+Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here (https://github.com/JMozes16/bris/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
+
+## Creating a Pull Request
+
