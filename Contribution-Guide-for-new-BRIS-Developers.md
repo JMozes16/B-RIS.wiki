@@ -68,7 +68,7 @@ Once that is finished, the last step is to publish the branch. A blue box will p
 ***
 
 ## Committing to your Branch
-Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here (https://github.com/JMozes16/bris/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
+Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here](https://github.com/JMozes16/bris/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
 
 ## Terminal
 The following code is how to commit and push to origin in the terminal:
