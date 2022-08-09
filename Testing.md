@@ -8,4 +8,4 @@ Test files can be identified by .test.js (Example: inverse.test.js). There are t
 
 # Running Test
 
- 
+To run test first ensure that you have installed the most current versions of npm and node.js. Steps to do so can be found [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm#less-common-operating-systems). 
