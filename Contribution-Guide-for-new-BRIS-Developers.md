@@ -1,6 +1,8 @@
 ## Welcome!
 To all the new B-RIS members, welcome! Here is a simple guide on how to get on the path to making your first contribution.
 
+***
+
 ## Clone the Repository
 There are two different ways to clone the repository, via terminal or Github Desktop
 
@@ -10,8 +12,6 @@ To run in a terminal:
 git clone https://github.com/JMozes16/bris 
 cd bris
 ```
-
-***
 
 ### Github Desktop
 For cloning the repository with GitHub desktop, feel free to follow along with the pictures that follow the written instructions.
@@ -27,6 +27,7 @@ When in the clone repository setting, there are three options, Github.com, GitHu
 \
 <img width="742" alt="second" src="https://user-images.githubusercontent.com/95391501/180616345-8a796dc3-9623-45a7-a408-7a887cbe82f7.PNG">
 
+***
 
 ## Start Development
 Now that we have the repository cloned, it is time to start developing! Since we don't have the issues created yet, it is up to you as the developer what you plan on contributing towards. When you want to start contributing, it is best to create a branch so that all of the changes are not happening on the master branch. 
@@ -53,22 +54,44 @@ For creating a new branch with GitHub desktop, feel free to follow along with th
 Now that GitHub Desktop is downloaded and the repository is cloned, the current branch that your desktop should be set on is master. Click on current branch and a dropdown menu with other branches, recent branches that you were working on, and the current branch.
 \
 \
-\
 <img width="955" alt="third" src="https://user-images.githubusercontent.com/95391501/183727928-9e38b81b-706d-4b4c-bc9f-28cfdaba239f.PNG">
-
-Click on the white button that says new branch. Enter the name of the branch. 
 \
+\
+Click on the white button that says new branch. Enter the name of the branch. 
 \
 \
 <img width="960" alt="fourth" src="https://user-images.githubusercontent.com/95391501/183728229-599b7f37-6b9f-48ef-b0a4-29f6256feca5.PNG">
 \
 \
-\
 Once that is finished, the last step is to publish the branch. A blue box will pop up once the branch is committed, from there all that is needed is to hit the darker blue button that "Publish Branch". Once that is published, you can begin coding!
 
+***
 
 ## Committing to your Branch
 Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here (https://github.com/JMozes16/bris/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
+
+## Terminal
+The following code is how to commit and push to origin in the terminal:
+```
+git add .
+git commit -m 'title of the changes you made'
+git push -u origin <branch-name>
+```
+The first line allows you to add all of the changed files to the branch. The second line commits the changes to the branch. The third line pushes the branch to the origin.
+
+## GitHub Desktop
+GitHub Desktop does a great job of keeping track of the files that you have edited and contributed to. When you want to commit your changes to the branch, on the left hand side of the screen you will see the files you have made changes to and at the bottom a blue button titled "Commit to 'branch_name'". Add a description or title and press commit!
+\
+\
+<img width="960" alt="sixth" src="https://user-images.githubusercontent.com/95391501/183747829-36721783-7aec-47e2-9a80-1ba77635273b.PNG">
+\
+\
+Once the commit goes through, push to the origin so other developers can see your work!
+\
+\
+<img width="960" alt="seventh" src="https://user-images.githubusercontent.com/95391501/183748215-19457f69-16ed-46ac-8780-e011671281dc.PNG">
+
+***
 
 ## Creating a Pull Request
 
