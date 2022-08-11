@@ -127,3 +127,16 @@ The final step is to add a description of what you changes you made so whoever i
 <img width="942" alt="5" src="https://user-images.githubusercontent.com/95391501/184168847-9720235c-c8e7-4d15-8dc2-ec03d5ed1eeb.PNG">
 
 ### GitHub Desktop
+With GitHub Desktop, the amount of steps drastically decreases. Once your branch is committed and pushed, a blue button will pop up that says "Create Pull Request".
+\
+\
+<img width="960" alt="6" src="https://user-images.githubusercontent.com/95391501/184174660-2fed607e-6690-4ce8-bf07-b35e8229e2af.PNG">
+\
+\
+From there, it will take you to the same page where you add a description of your changes as if you went through the site. Press submit when you are finished!
+\
+\
+<img width="942" alt="5" src="https://user-images.githubusercontent.com/95391501/184168847-9720235c-c8e7-4d15-8dc2-ec03d5ed1eeb.PNG">
+
+## That's All Folks!
+This is the end of the contribution guide! Every basic thing needed from learning how to clone the repo to creating a pull request is all here. Some other helpful links to stuff you may need are [testing instructions](https://github.com/JMozes16/B-RIS/wiki/Testing) and a soon to be created style guide. 
