@@ -9,8 +9,8 @@ There are two different ways to clone the repository, via terminal or Github Des
 ### Terminal
 To run in a terminal:
 ```
-git clone https://github.com/JMozes16/bris 
-cd bris
+git clone https://github.com/JMozes16/B-RIS 
+cd B-RIS
 ```
 
 ### Github Desktop
@@ -21,7 +21,7 @@ Either download or open GitHub desktop. Once downloaded and logged into your Git
 <img width="737" alt="first" src="https://user-images.githubusercontent.com/95391501/180616019-29ed6485-f644-4648-995f-f35c354c894c.PNG">
 
 \
-When in the clone repository setting, there are three options, Github.com, GitHub Enterprise, and URL. Click on URL, enter: [https://github.com/JMozes16/bris](https://github.com/JMozes16/bris) for the Repository URL / GitHub username and repository, and choose a local path best suited for you. (I recommend putting it in your GitHub folder in your Documents)
+When in the clone repository setting, there are three options, Github.com, GitHub Enterprise, and URL. Click on URL, enter: [https://github.com/JMozes16/B-RIS](https://github.com/JMozes16/B-RIS) for the Repository URL / GitHub username and repository, and choose a local path best suited for you. (I recommend putting it in your GitHub folder in your Documents)
 \
 \
 \
@@ -68,7 +68,7 @@ Once that is finished, the last step is to publish the branch. A blue box will p
 ***
 
 ## Committing to your Branch
-Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here](https://github.com/JMozes16/bris/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
+Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here](https://github.com/JMozes16/B-RIS/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
 
 ## Terminal
 The following code is how to commit and push to origin in the terminal:
