@@ -70,7 +70,7 @@ Once that is finished, the last step is to publish the branch. A blue box will p
 ## Committing to your Branch
 Whenever you are finished testing your code to make sure it runs safely and passes all tests (Testing instructions [here](https://github.com/JMozes16/B-RIS/wiki/Testing)) you can commit your changes locally and push them to the origin. As always, there are two different ways to commit and push: Terminal and GitHub Desktop
 
-## Terminal
+### Terminal
 The following code is how to commit and push to origin in the terminal:
 ```
 git add .
@@ -79,8 +79,8 @@ git push -u origin <branch-name>
 ```
 The first line allows you to add all of the changed files to the branch. The second line commits the changes to the branch. The third line pushes the branch to the origin.
 
-## GitHub Desktop
-GitHub Desktop does a great job of keeping track of the files that you have edited and contributed to. When you want to commit your changes to the branch, on the left hand side of the screen you will see the files you have made changes to and at the bottom a blue button titled "Commit to 'branch_name'". Add a description or title and press commit!
+### GitHub Desktop
+GitHub Desktop does a great job of keeping track of the files that you have edited and contributed to. When you want to commit your changes to the branch, on the left hand side of the screen you will see the files you have made changes to and at the bottom a blue button titled "Commit to 'branch_name". Add a description or title and press commit!
 \
 \
 <img width="960" alt="sixth" src="https://user-images.githubusercontent.com/95391501/183747829-36721783-7aec-47e2-9a80-1ba77635273b.PNG">
@@ -94,4 +94,36 @@ Once the commit goes through, push to the origin so other developers can see you
 ***
 
 ## Creating a Pull Request
+When all of your contributions were committed and pushed to the branch that you were working on, it is time to make a pull request! Making a pull request will allow for your code to be reviewed by the creators of BRIS, and be added to the master branch. Pull requests will not always be merged, there may be few changes that need to be made, but do not get discouraged, in due time your contributions will be shown in the main GitHub. Creating a pull request can only happen either through GitHub Desktop or through the GitHub itself.
 
+### GitHub
+Click [here](https://github.com/JMozes16/B-RIS) to go to the repository on GitHub. Looking at the header, click on the button that says "Pull requests"
+\
+\
+<img width="946" alt="1" src="https://user-images.githubusercontent.com/95391501/184166164-82a17df8-4093-425b-9457-7f85294e9098.PNG">
+\
+\
+Once you are at this part of the site, hit the green button that says "new pull request"
+\
+\
+<img width="960" alt="2" src="https://user-images.githubusercontent.com/95391501/184166258-bfbb3775-8424-44d1-834c-55bed9d6f78c.PNG">
+\
+\
+Now, you must specific which branch that you want to compare to the master branch and later merge. GitHub shows the most recent branches that were committed and pushed so you can choose which branch you contributed to and want to create the pull request for.
+\
+\
+<img width="942" alt="3" src="https://user-images.githubusercontent.com/95391501/184166617-a8633471-d8cd-4cdd-af1c-8e4e19db186c.PNG">
+\
+\
+Once you choose the branch, GitHub will show you a confirmation page of all the changes that were made to that branch. Hit "create pull request".
+\
+\
+<img width="944" alt="4" src="https://user-images.githubusercontent.com/95391501/184167362-e4a626e0-8133-4850-b156-6a03895c010e.PNG">
+\
+\
+The final step is to add a description of what you changes you made so whoever is reviewing your work has a better understanding! Press submit when you are finished!
+\
+\
+<img width="942" alt="5" src="https://user-images.githubusercontent.com/95391501/184168847-9720235c-c8e7-4d15-8dc2-ec03d5ed1eeb.PNG">
+
+### GitHub Desktop
