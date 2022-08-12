@@ -1,4 +1,4 @@
-## Welcome!
+# Welcome!
 To all the new B-RIS members, welcome! Here is a simple guide on how to get on the path to making your first contribution.
 
 ***
