@@ -17,8 +17,15 @@ For these test suites, generally it is great to have 15-20 cases **minimum**. Th
 To run tests the BRIS repository should have already been cloned (click for [here](https://github.com/JMozes16/B-RIS/wiki/Contribution-Guide-for-new-BRIS-Developers) the guide on how to clone). Once everything is set up and installed correctly, install the most current versions of npm and node.js in your terminal. Steps to install npm and node.js can be found [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm#less-common-operating-systems). Whether you are working on test suites or working on something related to appearance of the site, there are different ways to test.
 
 ### Testing with npm run test
+When you are finished adding to the test suites, or simply just want to make sure that the test suites are working, open a terminal and enter the prompt:
+`npm run test`
+When npm is finished running the tests, there are two options that will show; either all of the test cases working and everything passed or something happened and the test suites do not pass. Here are two visuals!
 
-### Testing with npm run
+<p align="center"><img width="411" alt="2" src="https://user-images.githubusercontent.com/95391501/184660389-b0d23304-613a-45b9-ac4f-3d3d5b92f072.PNG"></p>
 
+<p align="center"><img width="569" alt="3" src="https://user-images.githubusercontent.com/95391501/184660399-d7176aa2-d753-4d73-92b2-9f7dacfeea2e.PNG"></p>
 
-Open terminal, switch to the appropriate directory and run npm run test.
+### Testing with npm run start
+When you are developing code for BRIS that does have to deal with the test suites, for example editing the appearance of the website, you would enter this into your terminal:
+`npm run start`
+This will start running, and if everything runs smoothly the BRIS site will open. From there you should be able to see everything that on the site and the changes that you implemented. The changes **do not appear on the actual site**, it is just showing you an instance of what is different. If there is an error that will cause the site to crash, npm run start will open up an error screen.
